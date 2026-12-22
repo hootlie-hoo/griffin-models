@@ -4,7 +4,8 @@ import hashlib, json, os, sys, urllib.request
 MODELS = ["Qwen3-1.7B-q4f16_1-MLC", "Qwen3-1.7B-q4f32_1-MLC", "Qwen3-0.6B-q4f16_1-MLC", "Qwen3-0.6B-q4f32_1-MLC"]
 # One file out of a larger repo: folder here -> (source repo, file)
 GGUF = {"Qwen3-0.6B-Q4_K_M-GGUF": ("unsloth/Qwen3-0.6B-GGUF", "Qwen3-0.6B-Q4_K_M.gguf"),
-        "Qwen3-1.7B-Q4_K_M-GGUF": ("unsloth/Qwen3-1.7B-GGUF", "Qwen3-1.7B-Q4_K_M.gguf")}
+        "Qwen3-1.7B-Q4_K_M-GGUF": ("unsloth/Qwen3-1.7B-GGUF", "Qwen3-1.7B-Q4_K_M.gguf"),
+        "Qwen3.5-2B-Q4_K_M-GGUF": ("unsloth/Qwen3.5-2B-GGUF", "Qwen3.5-2B-Q4_K_M.gguf")}
 MODELS += GGUF
 PART = 90 * 1024 * 1024  # GitHub refuses files over 100 MB
 SKIP = {".gitattributes", "README.md"}
