@@ -1,0 +1,43 @@
+{
+ "source": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF",
+ "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+ "files": [
+  {
+   "name": "Qwen3.5-2B-Q4_K_M.gguf",
+   "size": 1280835840,
+   "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+   "parts": [
+    "Qwen3.5-2B-Q4_K_M.gguf.part0",
+    "Qwen3.5-2B-Q4_K_M.gguf.part1",
+    "Qwen3.5-2B-Q4_K_M.gguf.part2",
+    "Qwen3.5-2B-Q4_K_M.gguf.part3",
+    "Qwen3.5-2B-Q4_K_M.gguf.part4",
+    "Qwen3.5-2B-Q4_K_M.gguf.part5",
+    "Qwen3.5-2B-Q4_K_M.gguf.part6",
+    "Qwen3.5-2B-Q4_K_M.gguf.part7",
+    "Qwen3.5-2B-Q4_K_M.gguf.part8",
+    "Qwen3.5-2B-Q4_K_M.gguf.part9",
+    "Qwen3.5-2B-Q4_K_M.gguf.part10",
+    "Qwen3.5-2B-Q4_K_M.gguf.part11",
+    "Qwen3.5-2B-Q4_K_M.gguf.part12",
+    "Qwen3.5-2B-Q4_K_M.gguf.part13"
+   ],
+   "part_sha256": [
+    "be28bc2a41903c29d2885edf6b0693ebc2856e2efbc124fa2178128974023d33",
+    "4f5189bd803c9238f6b33f2b8f87bedac8548ca4b8697142ca39df3ae444b63e",
+    "b152b48332c72ae71ceefc65a4948c8d39232c033643b05f5ac74c332232182f",
+    "687fd7c0c398f8dbb44c4e509b45d335e84ac8e45ec3cfe01b8aa808ebec4037",
+    "85c822e3d81e2d0773baf35cd35cfe92b645b4b4c606becb786cf1f028d10027",
+    "6a17946807515c7c21a1d2c5f3d78f61e32a5fe3ebd6fa6484d8256717ff599e",
+    "4f6ce2f9ec05bfd4a0a0b60225fee8b6ab16701d99f82fc3005f86edaeea26d2",
+    "4574bdce06020192b637b8a04113ba48522803934121c8c29bbd42e530e4b3a3",
+    "aa2c80bccfd1fbe5553facf3c1e29bcd5140cddb03575f1e3b487931a3541889",
+    "47ff3343951d30ff389cdf2042c3fce41c50d955fb5996283a88146cf34196ba",
+    "95cffcc9d0ab833c3b65e230d7cffbcd5f4fb3b82ba2b20906151ffe48ef6fe9",
+    "d61a5bb11b51aae8057f60134cd79e7cefa6c307175a2570c271d8e850268cc5",
+    "500472727fe4e6f5edc4913a1cefd5b5e9bab8d05117f927567723202a4d0c42",
+    "f773bb6c592fc4852b192bc41f0eb7a756e68d237c863e081e92162d28f84ae1"
+   ]
+  }
+ ]
+}
