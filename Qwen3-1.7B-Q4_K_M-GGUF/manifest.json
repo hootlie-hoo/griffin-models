@@ -1,0 +1,25 @@
+{
+ "source": "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF",
+ "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+ "files": [
+  {
+   "name": "Qwen3-1.7B-Q4_K_M.gguf",
+   "size": 1107409472,
+   "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+   "parts": [
+    "Qwen3-1.7B-Q4_K_M.gguf.part0",
+    "Qwen3-1.7B-Q4_K_M.gguf.part1",
+    "Qwen3-1.7B-Q4_K_M.gguf.part2",
+    "Qwen3-1.7B-Q4_K_M.gguf.part3",
+    "Qwen3-1.7B-Q4_K_M.gguf.part4",
+    "Qwen3-1.7B-Q4_K_M.gguf.part5",
+    "Qwen3-1.7B-Q4_K_M.gguf.part6",
+    "Qwen3-1.7B-Q4_K_M.gguf.part7",
+    "Qwen3-1.7B-Q4_K_M.gguf.part8",
+    "Qwen3-1.7B-Q4_K_M.gguf.part9",
+    "Qwen3-1.7B-Q4_K_M.gguf.part10",
+    "Qwen3-1.7B-Q4_K_M.gguf.part11"
+   ]
+  }
+ ]
+}
