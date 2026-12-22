@@ -1,0 +1,21 @@
+name: Copy models
+on:
+  push:
+    paths: [copy.py, .github/workflows/copy.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: copy-models
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          save() { git add -A; git diff --cached --quiet || { git commit -qm "$1"; git push; }; }
+          python3 copy.py license; save "Qwen3 licence"
+          python3 copy.py 0; save "Copy Qwen3-1.7B-q4f16_1-MLC"
+          python3 copy.py 1; save "Copy Qwen3-1.7B-q4f32_1-MLC"
