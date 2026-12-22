@@ -12,6 +12,13 @@
     "Qwen3-0.6B-Q4_K_M.gguf.part2",
     "Qwen3-0.6B-Q4_K_M.gguf.part3",
     "Qwen3-0.6B-Q4_K_M.gguf.part4"
+   ],
+   "part_sha256": [
+    "80114f99f516875ad12d8322e76a70e49c797e38f4c53ab2a4bc7513aad9e152",
+    "7d834a32c39c7e67bc8c2a06ad61ee750b55b3a58995822c36f5ea24332f9560",
+    "dde859443f35a28b301b146dc6025b8f6518c15bb9a1311bb7b7ad680b328dd3",
+    "5cc942880b2ee29ec5d3c285998d7e11439d4a44e2d0145a491cca2c79e1b04a",
+    "5e8accf197b61af34d829d495a4ae15a35d9eaaa0ad184de31edac12d814bdaf"
    ]
   }
  ]

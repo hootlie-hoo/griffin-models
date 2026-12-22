@@ -34,7 +34,8 @@ def copy(name):
         for i, p in enumerate(parts):
             with open(f"{name}/{p}", "wb") as out:
                 out.write(data[i * PART:(i + 1) * PART])
-        files.append({"name": n, "size": len(data), "sha256": sha, "parts": parts})
+        files.append({"name": n, "size": len(data), "sha256": sha, "parts": parts,
+                      "part_sha256": [hashlib.sha256(data[i * PART:(i + 1) * PART]).hexdigest() for i in range(len(parts))]})
         print(name, n, len(data), "hash checked" if want else "size checked", flush=True)
     if not files:
         sys.exit(f"{name}: nothing to copy")
