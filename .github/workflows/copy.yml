@@ -16,7 +16,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           save() { git add -A; git diff --cached --quiet || { git commit -qm "$1"; git push; }; }
-          for i in 0 1 2 3; do
+          for i in 0 1 2 3 4 5; do
             name=$(python3 copy.py name $i)
             [ -f "$name/manifest.json" ] || { python3 copy.py $i; save "Copy $name"; }
           done
