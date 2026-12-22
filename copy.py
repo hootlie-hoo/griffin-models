@@ -1,7 +1,7 @@
 """Copy the model files listed in MODELS from Hugging Face into this repo, one folder each, with a manifest."""
 import hashlib, json, os, sys, urllib.request
 
-MODELS = ["Qwen3-1.7B-q4f16_1-MLC", "Qwen3-1.7B-q4f32_1-MLC"]
+MODELS = ["Qwen3-1.7B-q4f16_1-MLC", "Qwen3-1.7B-q4f32_1-MLC", "Qwen3-0.6B-q4f16_1-MLC", "Qwen3-0.6B-q4f32_1-MLC"]
 PART = 90 * 1024 * 1024  # GitHub refuses files over 100 MB
 SKIP = {".gitattributes", "README.md"}
 HF = "https://huggingface.co/"
@@ -38,5 +38,7 @@ def copy(name):
 if __name__ == "__main__":
     if sys.argv[1] == "license":
         open("LICENSE", "wb").write(get(HF + "Qwen/Qwen3-1.7B/resolve/main/LICENSE"))
+    elif sys.argv[1] == "name":
+        print(MODELS[int(sys.argv[2])])
     else:
         copy(MODELS[int(sys.argv[1])])

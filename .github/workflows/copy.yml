@@ -16,6 +16,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           save() { git add -A; git diff --cached --quiet || { git commit -qm "$1"; git push; }; }
-          python3 copy.py license; save "Qwen3 licence"
-          python3 copy.py 0; save "Copy Qwen3-1.7B-q4f16_1-MLC"
-          python3 copy.py 1; save "Copy Qwen3-1.7B-q4f32_1-MLC"
+          for i in 0 1 2 3; do
+            name=$(python3 copy.py name $i)
+            [ -f "$name/manifest.json" ] || { python3 copy.py $i; save "Copy $name"; }
+          done
